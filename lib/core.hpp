@@ -20,19 +20,19 @@ constexpr ll LINF = 1ll << 62;
 constexpr ll NEG_LINF = -LINF;
 
 template <typename T> inline bool chmax(T &a, const T &b) {
-  if (a < b) {
-    a = b;
-    return true;
-  }
-  return false;
+	if (a < b) {
+		a = b;
+		return true;
+	}
+	return false;
 }
 
 template <typename T> inline bool chmin(T &a, const T &b) {
-  if (a > b) {
-    a = b;
-    return true;
-  }
-  return false;
+	if (a > b) {
+		a = b;
+		return true;
+	}
+	return false;
 }
 
 template <typename T>

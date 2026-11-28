@@ -1,7 +1,8 @@
 #ifndef INOUT_FILE
 #define INOUT_FILE
 
-#include "core.hpp"
+#include <bits/stdc++.h>
+using namespace std;
 
 inline void yn(const bool &tf) {
     if(tf)cout<<"Yes"<<endl;
