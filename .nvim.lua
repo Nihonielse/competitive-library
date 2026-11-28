@@ -141,7 +141,6 @@ local function build(callback)
 		"-O0",
 		"-g",
 		"-Wall",
-		"-Wextra",
 		source,
 		"-o",
 		output,
@@ -396,3 +395,8 @@ vim.keymap.set("n", "<leader>ci", paste_input, {
 vim.keymap.set("n", "<leader>dd", debug_program, {
 	desc = "CP: Build if needed and Debug",
 })
+
+-- ファンクションキーのショートカット
+vim.keymap.set("n", "<F5>", "<leader>dd", { remap = true, desc = "Debug" })
+vim.keymap.set("n", "<F6>", "<leader>ci", { remap = true, desc = "Paste clipboard to input" })
+vim.keymap.set("n", "<F8>", "<leader>co", { remap = true, desc = "Bundle and copy" })
